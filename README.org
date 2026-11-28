@@ -1,4 +1,4 @@
-# vl
+* vl
 
 #+begin_quote
 *Warning*: This is very WIP. The public API could change at any moment without warning.
@@ -7,7 +7,7 @@
 ~vl~ is a virtual machine in c.
 It comes with the vasm assembler.
 
-## Quickstart
+** Quickstart
 
 #+begin_src sh
 $ gcc -o make make.c
